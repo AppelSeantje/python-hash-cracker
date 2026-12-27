@@ -5,9 +5,9 @@ The `project.py` file contains the main logic required to attempt to "crack" MD5
 
 
 #### Usage
-In the context of testing the program, I recommend starting by running `python hashgen.py`. This prompts the user for a string which will then return a hashed version of the string for use in testing the main program.
+In the context of testing the program, I recommend opening a terminal and starting by running `python hashgen.py`. This prompts the user for a string which will then return a hashed version of the string for use in testing the main program.
 
-Opening the terminal and running `python project.py -h` or with the option `--help` will provide the user with instructions on how to use the program.
+Running `python project.py -h` or with the option `--help` will provide the user with instructions on how to use the program.
 
 `project.py` requires one of 2 arguments (aside from `-h/--help`).
 Running `python project.py -d` or with the option `--dictionary` instead, allows the user to input a hash and attempt to crack it by comparing it to a predefined list of common passwords (dictionary attack). If it fails, the user will be prompted if they'd like to try "brute-force mode" with the same hash.
